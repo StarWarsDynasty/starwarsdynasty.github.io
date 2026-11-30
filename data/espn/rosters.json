@@ -1,7 +1,7 @@
 {
  "source": "espn",
  "season": 2026,
- "updated": "2026-11-29T17:45:26+00:00",
+ "updated": "2026-11-30T22:29:01+00:00",
  "draft_complete": true,
  "teams": {
   "renbarger": [
@@ -11,7 +11,7 @@
     "pos": "RB",
     "nfl": "NYG",
     "slot": "FLEX",
-    "injury": "ACTIVE",
+    "injury": "QUESTIONABLE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221993
    },
@@ -21,7 +21,7 @@
     "pos": "QB",
     "nfl": "NO",
     "slot": "SFLEX",
-    "injury": "ACTIVE",
+    "injury": "QUESTIONABLE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221993
    },
@@ -323,7 +323,7 @@
     "pos": "WR",
     "nfl": "CLE",
     "slot": "Bench",
-    "injury": "QUESTIONABLE",
+    "injury": "OUT",
     "acq_type": "DRAFT",
     "acq_date": 1787886221994
    },
@@ -445,7 +445,7 @@
     "pos": "TE",
     "nfl": "CHI",
     "slot": "TE",
-    "injury": "DOUBTFUL",
+    "injury": "OUT",
     "acq_type": "DRAFT",
     "acq_date": 1787886221993
    },
@@ -837,7 +837,7 @@
     "pos": "TE",
     "nfl": "JAX",
     "slot": "Bench",
-    "injury": "ACTIVE",
+    "injury": "QUESTIONABLE",
     "acq_type": "ADD",
     "acq_date": 1792049467725
    },
@@ -898,7 +898,7 @@
     "name": "Mac Jones",
     "pos": "QB",
     "nfl": "SF",
-    "slot": "Bench",
+    "slot": "SFLEX",
     "injury": "ACTIVE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221994
@@ -929,7 +929,7 @@
     "pos": "WR",
     "nfl": "WSH",
     "slot": "WR",
-    "injury": "ACTIVE",
+    "injury": "DOUBTFUL",
     "acq_type": "TRADE",
     "acq_date": 1792087623769
    },
@@ -998,7 +998,7 @@
     "name": "Austin Ekeler",
     "pos": "RB",
     "nfl": "WSH",
-    "slot": "SFLEX",
+    "slot": "Bench",
     "injury": "ACTIVE",
     "acq_type": "ADD",
     "acq_date": 1794529440723
@@ -1039,7 +1039,7 @@
     "pos": "WR",
     "nfl": "NE",
     "slot": "Bench",
-    "injury": "ACTIVE",
+    "injury": "QUESTIONABLE",
     "acq_type": "ADD",
     "acq_date": 1795714715629
    },
@@ -1343,7 +1343,7 @@
     "pos": "QB",
     "nfl": "CLE",
     "slot": "SFLEX",
-    "injury": "ACTIVE",
+    "injury": "OUT",
     "acq_type": "DRAFT",
     "acq_date": 1787886221994
    },
@@ -1483,7 +1483,7 @@
     "pos": "QB",
     "nfl": "PIT",
     "slot": "Bench",
-    "injury": "OUT",
+    "injury": "ACTIVE",
     "acq_type": "ADD",
     "acq_date": 1795682431542
    }
@@ -1515,7 +1515,7 @@
     "pos": "TE",
     "nfl": "LV",
     "slot": "Bench",
-    "injury": "QUESTIONABLE",
+    "injury": "OUT",
     "acq_type": "DRAFT",
     "acq_date": 1787886221993
    },
@@ -1565,7 +1565,7 @@
     "pos": "RB",
     "nfl": "KC",
     "slot": "Bench",
-    "injury": "OUT",
+    "injury": "ACTIVE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221994
    },
@@ -1605,7 +1605,7 @@
     "pos": "QB",
     "nfl": "LAR",
     "slot": "Bench",
-    "injury": "OUT",
+    "injury": "ACTIVE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221994
    },
@@ -1645,7 +1645,7 @@
     "pos": "RB",
     "nfl": "LAC",
     "slot": "RB",
-    "injury": "ACTIVE",
+    "injury": "QUESTIONABLE",
     "acq_type": "ADD",
     "acq_date": 1793457284133
    },
@@ -1765,7 +1765,7 @@
     "espn_id": "3917792",
     "name": "Daniel Jones",
     "pos": "QB",
-    "nfl": "FA",
+    "nfl": "ATL",
     "slot": "Bench",
     "injury": "ACTIVE",
     "acq_type": "DRAFT",
@@ -2291,7 +2291,7 @@
     "pos": "WR",
     "nfl": "MIA",
     "slot": "Bench",
-    "injury": "ACTIVE",
+    "injury": "OUT",
     "acq_type": "ADD",
     "acq_date": 1790896286611
    },
@@ -2353,7 +2353,7 @@
     "pos": "WR",
     "nfl": "SF",
     "slot": "FLEX",
-    "injury": "QUESTIONABLE",
+    "injury": "ACTIVE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221994
    },
@@ -2433,7 +2433,7 @@
     "pos": "QB",
     "nfl": "CIN",
     "slot": "QB",
-    "injury": "ACTIVE",
+    "injury": "QUESTIONABLE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221994
    },
@@ -2473,7 +2473,7 @@
     "pos": "WR",
     "nfl": "SF",
     "slot": "Bench",
-    "injury": "ACTIVE",
+    "injury": "QUESTIONABLE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221994
    },
