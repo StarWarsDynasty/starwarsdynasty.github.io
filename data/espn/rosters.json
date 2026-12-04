@@ -1,7 +1,7 @@
 {
  "source": "espn",
  "season": 2026,
- "updated": "2026-12-03T11:29:01+00:00",
+ "updated": "2026-12-04T17:55:08+00:00",
  "draft_complete": true,
  "teams": {
   "renbarger": [
@@ -161,7 +161,7 @@
     "pos": "RB",
     "nfl": "BUF",
     "slot": "RB",
-    "injury": "ACTIVE",
+    "injury": "QUESTIONABLE",
     "acq_type": "TRADE",
     "acq_date": 1790061510065
    },
@@ -201,7 +201,7 @@
     "pos": "TE",
     "nfl": "PIT",
     "slot": "Bench",
-    "injury": "ACTIVE",
+    "injury": "QUESTIONABLE",
     "acq_type": "ADD",
     "acq_date": 1792654093331
    },
@@ -222,7 +222,7 @@
     "name": "Justin Herbert",
     "pos": "QB",
     "nfl": "LAC",
-    "slot": "Bench",
+    "slot": "QB",
     "injury": "QUESTIONABLE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221993
@@ -242,7 +242,7 @@
     "name": "Nico Collins",
     "pos": "WR",
     "nfl": "HOU",
-    "slot": "WR",
+    "slot": "FLEX",
     "injury": "ACTIVE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221993
@@ -252,7 +252,7 @@
     "name": "Dak Prescott",
     "pos": "QB",
     "nfl": "DAL",
-    "slot": "QB",
+    "slot": "SFLEX",
     "injury": "ACTIVE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221993
@@ -263,7 +263,7 @@
     "pos": "RB",
     "nfl": "SEA",
     "slot": "Bench",
-    "injury": "ACTIVE",
+    "injury": "QUESTIONABLE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221994
    },
@@ -332,7 +332,7 @@
     "name": "Chiefs D/ST",
     "pos": "D/ST",
     "nfl": "KC",
-    "slot": "Bench",
+    "slot": "D/ST",
     "injury": "",
     "acq_type": "DRAFT",
     "acq_date": 1787886221994
@@ -342,7 +342,7 @@
     "name": "Jordyn Tyson",
     "pos": "WR",
     "nfl": "NO",
-    "slot": "FLEX",
+    "slot": "WR",
     "injury": "ACTIVE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221994
@@ -412,7 +412,7 @@
     "name": "Anthony Richardson Sr.",
     "pos": "QB",
     "nfl": "IND",
-    "slot": "SFLEX",
+    "slot": "Bench",
     "injury": "ACTIVE",
     "acq_type": "ADD",
     "acq_date": 1795682431539
@@ -422,7 +422,7 @@
     "name": "Giants D/ST",
     "pos": "D/ST",
     "nfl": "NYG",
-    "slot": "D/ST",
+    "slot": "Bench",
     "injury": "",
     "acq_type": "ADD",
     "acq_date": 1795682431541
@@ -514,7 +514,7 @@
     "name": "Rams D/ST",
     "pos": "D/ST",
     "nfl": "LAR",
-    "slot": "D/ST",
+    "slot": "Bench",
     "injury": "",
     "acq_type": "DRAFT",
     "acq_date": 1787886221994
@@ -584,7 +584,7 @@
     "name": "Kyle McCord",
     "pos": "QB",
     "nfl": "MIA",
-    "slot": "QB",
+    "slot": "SFLEX",
     "injury": "ACTIVE",
     "acq_type": "ADD",
     "acq_date": 1794471744007
@@ -594,7 +594,7 @@
     "name": "Tommy DeVito",
     "pos": "QB",
     "nfl": "NE",
-    "slot": "SFLEX",
+    "slot": "QB",
     "injury": "ACTIVE",
     "acq_type": "ADD",
     "acq_date": 1795275988189
@@ -614,7 +614,7 @@
     "name": "Eagles D/ST",
     "pos": "D/ST",
     "nfl": "PHI",
-    "slot": "Bench",
+    "slot": "D/ST",
     "injury": "",
     "acq_type": "ADD",
     "acq_date": 1796286800520
@@ -630,14 +630,14 @@
     "acq_date": 1796286800538
    },
    {
-    "espn_id": "3924327",
-    "name": "Drew Lock",
-    "pos": "QB",
-    "nfl": "SEA",
+    "espn_id": "4368003",
+    "name": "Andrei Iosivas",
+    "pos": "WR",
+    "nfl": "CIN",
     "slot": "Bench",
-    "injury": "INJURY_RESERVE",
-    "acq_type": "TRADE",
-    "acq_date": 1796297147042
+    "injury": "ACTIVE",
+    "acq_type": "ADD",
+    "acq_date": 1796352770346
    }
   ],
   "k_mcmillan": [
@@ -657,7 +657,7 @@
     "pos": "QB",
     "nfl": "LAR",
     "slot": "Bench",
-    "injury": "ACTIVE",
+    "injury": "QUESTIONABLE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221993
    },
@@ -919,7 +919,7 @@
     "pos": "WR",
     "nfl": "ATL",
     "slot": "Bench",
-    "injury": "ACTIVE",
+    "injury": "QUESTIONABLE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221994
    },
@@ -1008,27 +1008,17 @@
     "name": "Mack Hollins",
     "pos": "WR",
     "nfl": "NE",
-    "slot": "WR",
+    "slot": "Bench",
     "injury": "QUESTIONABLE",
     "acq_type": "ADD",
     "acq_date": 1795714715629
-   },
-   {
-    "espn_id": "4686658",
-    "name": "Mike Washington Jr.",
-    "pos": "RB",
-    "nfl": "LV",
-    "slot": "Bench",
-    "injury": "ACTIVE",
-    "acq_type": "ADD",
-    "acq_date": 1795714726291
    },
    {
     "espn_id": "4431545",
     "name": "Will Shipley",
     "pos": "RB",
     "nfl": "PHI",
-    "slot": "SFLEX",
+    "slot": "Bench",
     "injury": "QUESTIONABLE",
     "acq_type": "ADD",
     "acq_date": 1795714734667
@@ -1038,7 +1028,7 @@
     "name": "Kedon Slovis",
     "pos": "QB",
     "nfl": "ARI",
-    "slot": "Bench",
+    "slot": "SFLEX",
     "injury": "ACTIVE",
     "acq_type": "ADD",
     "acq_date": 1796286800537
@@ -1048,8 +1038,8 @@
     "name": "Chimere Dike",
     "pos": "WR",
     "nfl": "TEN",
-    "slot": "Bench",
-    "injury": "QUESTIONABLE",
+    "slot": "WR",
+    "injury": "OUT",
     "acq_type": "ADD",
     "acq_date": 1796286800538
    },
@@ -1062,6 +1052,16 @@
     "injury": "",
     "acq_type": "ADD",
     "acq_date": 1796286800540
+   },
+   {
+    "espn_id": "4243331",
+    "name": "Cade Otton",
+    "pos": "TE",
+    "nfl": "TB",
+    "slot": "TE",
+    "injury": "ACTIVE",
+    "acq_type": "ADD",
+    "acq_date": 1796314534456
    }
   ],
   "turowsky": [
@@ -1478,14 +1478,14 @@
     "acq_date": 1795507245934
    },
    {
-    "espn_id": "4714771",
-    "name": "Drew Allar",
-    "pos": "QB",
-    "nfl": "PIT",
-    "slot": "Bench",
+    "espn_id": "5081335",
+    "name": "Drew Stevens",
+    "pos": "K",
+    "nfl": "WSH",
+    "slot": "K",
     "injury": "ACTIVE",
     "acq_type": "ADD",
-    "acq_date": 1795682431542
+    "acq_date": 1796308525807
    }
   ],
   "talaric_patch": [
@@ -1605,7 +1605,7 @@
     "pos": "QB",
     "nfl": "LAR",
     "slot": "Bench",
-    "injury": "ACTIVE",
+    "injury": "OUT",
     "acq_type": "DRAFT",
     "acq_date": 1787886221994
    },
@@ -1615,7 +1615,7 @@
     "pos": "WR",
     "nfl": "PIT",
     "slot": "Bench",
-    "injury": "ACTIVE",
+    "injury": "QUESTIONABLE",
     "acq_type": "ADD",
     "acq_date": 1790406633342
    },
@@ -2423,7 +2423,7 @@
     "pos": "QB",
     "nfl": "CIN",
     "slot": "SFLEX",
-    "injury": "QUESTIONABLE",
+    "injury": "ACTIVE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221994
    },
@@ -2473,7 +2473,7 @@
     "pos": "QB",
     "nfl": "ARI",
     "slot": "Bench",
-    "injury": "DOUBTFUL",
+    "injury": "OUT",
     "acq_type": "DRAFT",
     "acq_date": 1787886221994
    },
@@ -2513,7 +2513,7 @@
     "pos": "RB",
     "nfl": "MIA",
     "slot": "Bench",
-    "injury": "QUESTIONABLE",
+    "injury": "ACTIVE",
     "acq_type": "TRADE",
     "acq_date": 1795141279988
    },
