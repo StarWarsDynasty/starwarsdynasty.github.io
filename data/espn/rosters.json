@@ -1,7 +1,7 @@
 {
  "source": "espn",
  "season": 2026,
- "updated": "2026-12-07T22:48:21+00:00",
+ "updated": "2026-12-08T21:19:48+00:00",
  "draft_complete": true,
  "teams": {
   "renbarger": [
@@ -11,7 +11,7 @@
     "pos": "RB",
     "nfl": "NYG",
     "slot": "Bench",
-    "injury": "OUT",
+    "injury": "QUESTIONABLE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221993
    },
@@ -222,7 +222,7 @@
     "name": "Justin Herbert",
     "pos": "QB",
     "nfl": "LAC",
-    "slot": "QB",
+    "slot": "SFLEX",
     "injury": "ACTIVE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221993
@@ -242,7 +242,7 @@
     "name": "Nico Collins",
     "pos": "WR",
     "nfl": "HOU",
-    "slot": "FLEX",
+    "slot": "WR",
     "injury": "ACTIVE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221993
@@ -252,7 +252,7 @@
     "name": "Dak Prescott",
     "pos": "QB",
     "nfl": "DAL",
-    "slot": "SFLEX",
+    "slot": "Bench",
     "injury": "ACTIVE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221993
@@ -293,7 +293,7 @@
     "pos": "WR",
     "nfl": "JAX",
     "slot": "Bench",
-    "injury": "OUT",
+    "injury": "QUESTIONABLE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221994
    },
@@ -342,7 +342,7 @@
     "name": "Jordyn Tyson",
     "pos": "WR",
     "nfl": "NO",
-    "slot": "WR",
+    "slot": "FLEX",
     "injury": "ACTIVE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221994
@@ -412,7 +412,7 @@
     "name": "Anthony Richardson Sr.",
     "pos": "QB",
     "nfl": "IND",
-    "slot": "Bench",
+    "slot": "QB",
     "injury": "ACTIVE",
     "acq_type": "ADD",
     "acq_date": 1795682431539
@@ -574,7 +574,7 @@
     "name": "Kyle McCord",
     "pos": "QB",
     "nfl": "MIA",
-    "slot": "Bench",
+    "slot": "SFLEX",
     "injury": "ACTIVE",
     "acq_type": "ADD",
     "acq_date": 1794471744007
@@ -634,7 +634,7 @@
     "name": "Devin Singletary",
     "pos": "RB",
     "nfl": "NYG",
-    "slot": "SFLEX",
+    "slot": "Bench",
     "injury": "ACTIVE",
     "acq_type": "ADD",
     "acq_date": 1796567474714
@@ -837,7 +837,7 @@
     "pos": "TE",
     "nfl": "JAX",
     "slot": "Bench",
-    "injury": "OUT",
+    "injury": "QUESTIONABLE",
     "acq_type": "ADD",
     "acq_date": 1792049467725
    },
@@ -1161,7 +1161,7 @@
     "pos": "WR",
     "nfl": "MIN",
     "slot": "Bench",
-    "injury": "ACTIVE",
+    "injury": "QUESTIONABLE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221993
    },
@@ -1515,7 +1515,7 @@
     "pos": "TE",
     "nfl": "LV",
     "slot": "Bench",
-    "injury": "OUT",
+    "injury": "QUESTIONABLE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221993
    },
@@ -1645,7 +1645,7 @@
     "pos": "RB",
     "nfl": "LAC",
     "slot": "Bench",
-    "injury": "OUT",
+    "injury": "DOUBTFUL",
     "acq_type": "ADD",
     "acq_date": 1793457284133
    },
@@ -1706,7 +1706,7 @@
     "name": "Breece Hall",
     "pos": "RB",
     "nfl": "NYJ",
-    "slot": "Bench",
+    "slot": "FLEX",
     "injury": "ACTIVE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221993
@@ -1736,8 +1736,8 @@
     "name": "Bhayshul Tuten",
     "pos": "RB",
     "nfl": "JAX",
-    "slot": "Bench",
-    "injury": "OUT",
+    "slot": "RB",
+    "injury": "QUESTIONABLE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221993
    },
@@ -1796,7 +1796,7 @@
     "name": "Travis Kelce",
     "pos": "TE",
     "nfl": "KC",
-    "slot": "SFLEX",
+    "slot": "Bench",
     "injury": "ACTIVE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221994
@@ -1826,7 +1826,7 @@
     "name": "Emmett Johnson",
     "pos": "RB",
     "nfl": "KC",
-    "slot": "FLEX",
+    "slot": "Bench",
     "injury": "ACTIVE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221994
@@ -1836,7 +1836,7 @@
     "name": "Alvin Kamara",
     "pos": "RB",
     "nfl": "NO",
-    "slot": "RB",
+    "slot": "Bench",
     "injury": "ACTIVE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221994
@@ -1896,7 +1896,7 @@
     "name": "Spencer Rattler",
     "pos": "QB",
     "nfl": "NO",
-    "slot": "Bench",
+    "slot": "SFLEX",
     "injury": "ACTIVE",
     "acq_type": "ADD",
     "acq_date": 1796286800520
@@ -1989,7 +1989,7 @@
     "pos": "WR",
     "nfl": "NYJ",
     "slot": "Bench",
-    "injury": "OUT",
+    "injury": "QUESTIONABLE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221994
    },
@@ -2039,7 +2039,7 @@
     "pos": "TE",
     "nfl": "PHI",
     "slot": "Bench",
-    "injury": "OUT",
+    "injury": "QUESTIONABLE",
     "acq_type": "ADD",
     "acq_date": 1791484842264
    },
@@ -2098,7 +2098,7 @@
     "name": "Samaje Perine",
     "pos": "RB",
     "nfl": "CIN",
-    "slot": "FLEX",
+    "slot": "Bench",
     "injury": "ACTIVE",
     "acq_type": "ADD",
     "acq_date": 1795078975380
@@ -2108,7 +2108,7 @@
     "name": "Justice Hill",
     "pos": "RB",
     "nfl": "BAL",
-    "slot": "Bench",
+    "slot": "FLEX",
     "injury": "ACTIVE",
     "acq_type": "TRADE",
     "acq_date": 1795312515180
@@ -2140,7 +2140,7 @@
     "name": "George Pickens",
     "pos": "WR",
     "nfl": "DAL",
-    "slot": "WR",
+    "slot": "Bench",
     "injury": "ACTIVE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221994
@@ -2150,7 +2150,7 @@
     "name": "Texans D/ST",
     "pos": "D/ST",
     "nfl": "HOU",
-    "slot": "Bench",
+    "slot": "D/ST",
     "injury": "",
     "acq_type": "DRAFT",
     "acq_date": 1787886221994
@@ -2210,7 +2210,7 @@
     "name": "Brandon Aubrey",
     "pos": "K",
     "nfl": "DAL",
-    "slot": "K",
+    "slot": "Bench",
     "injury": "ACTIVE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221994
@@ -2220,7 +2220,7 @@
     "name": "Jonathan Taylor",
     "pos": "RB",
     "nfl": "IND",
-    "slot": "Bench",
+    "slot": "FLEX",
     "injury": "ACTIVE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221994
@@ -2270,7 +2270,7 @@
     "name": "Stefon Diggs",
     "pos": "WR",
     "nfl": "WSH",
-    "slot": "FLEX",
+    "slot": "Bench",
     "injury": "ACTIVE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221994
@@ -2290,7 +2290,7 @@
     "name": "Packers D/ST",
     "pos": "D/ST",
     "nfl": "GB",
-    "slot": "D/ST",
+    "slot": "Bench",
     "injury": "",
     "acq_type": "ADD",
     "acq_date": 1793288315797
@@ -2310,8 +2310,8 @@
     "name": "Tee Higgins",
     "pos": "WR",
     "nfl": "CIN",
-    "slot": "Bench",
-    "injury": "OUT",
+    "slot": "WR",
+    "injury": "QUESTIONABLE",
     "acq_type": "TRADE",
     "acq_date": 1795312515180
    },
@@ -2463,7 +2463,7 @@
     "pos": "WR",
     "nfl": "SF",
     "slot": "Bench",
-    "injury": "OUT",
+    "injury": "QUESTIONABLE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221994
    },
@@ -2552,87 +2552,87 @@
  "records": {
   "renbarger": {
    "team_name": "Dark Helmet",
-   "wins": 7,
+   "wins": 8,
    "losses": 5,
    "ties": 0,
-   "points_for": 1369.8000000000002
+   "points_for": 1461.92
   },
   "andersen": {
    "team_name": "The Trash Compactor",
    "wins": 7,
-   "losses": 5,
+   "losses": 6,
    "ties": 0,
-   "points_for": 1307.86
+   "points_for": 1399.1399999999999
   },
   "b_mcmillan": {
    "team_name": "Padawan McJarJar",
-   "wins": 4,
+   "wins": 5,
    "losses": 8,
    "ties": 0,
-   "points_for": 1209.3600000000001
+   "points_for": 1349.8600000000001
   },
   "k_mcmillan": {
    "team_name": "Jeanty Fett",
-   "wins": 7,
+   "wins": 8,
    "losses": 5,
    "ties": 0,
-   "points_for": 1417.3
+   "points_for": 1535.06
   },
   "tusa_chen": {
    "team_name": "Wookies of the Year",
    "wins": 3,
-   "losses": 9,
+   "losses": 10,
    "ties": 0,
-   "points_for": 1257.42
+   "points_for": 1340.7
   },
   "turowsky": {
    "team_name": "Salacious B Crumb",
    "wins": 6,
-   "losses": 6,
+   "losses": 7,
    "ties": 0,
-   "points_for": 1413.3400000000004
+   "points_for": 1544.4800000000005
   },
   "armijo_pendleton": {
    "team_name": "Denver Dewbacks",
-   "wins": 6,
+   "wins": 7,
    "losses": 6,
    "ties": 0,
-   "points_for": 1356.6600000000003
+   "points_for": 1502.1800000000003
   },
   "talaric_patch": {
    "team_name": "Manorwood Moffs",
    "wins": 6,
-   "losses": 6,
+   "losses": 7,
    "ties": 0,
-   "points_for": 1486.6600000000003
+   "points_for": 1583.5600000000004
   },
   "turner": {
    "team_name": "Revenge of the Swift",
    "wins": 4,
-   "losses": 8,
+   "losses": 9,
    "ties": 0,
-   "points_for": 1360.8400000000001
+   "points_for": 1447.7
   },
   "bubernak": {
    "team_name": "The McCaffalorian",
-   "wins": 3,
+   "wins": 4,
    "losses": 9,
    "ties": 0,
-   "points_for": 1403.3
+   "points_for": 1493.58
   },
   "stone": {
    "team_name": "Angry Ewoks",
-   "wins": 11,
+   "wins": 12,
    "losses": 1,
    "ties": 0,
-   "points_for": 1794.0399999999997
+   "points_for": 1903.1799999999998
   },
   "sands": {
    "team_name": "Qui-gon Judkins",
    "wins": 8,
-   "losses": 4,
+   "losses": 5,
    "ties": 0,
-   "points_for": 1501.42
+   "points_for": 1582.76
   }
  }
 }
