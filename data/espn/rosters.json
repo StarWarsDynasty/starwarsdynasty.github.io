@@ -1,7 +1,7 @@
 {
  "source": "espn",
  "season": 2026,
- "updated": "2026-12-12T02:25:46+00:00",
+ "updated": "2026-12-13T01:07:46+00:00",
  "draft_complete": true,
  "teams": {
   "renbarger": [
@@ -292,8 +292,8 @@
     "name": "Parker Washington",
     "pos": "WR",
     "nfl": "JAX",
-    "slot": "FLEX",
-    "injury": "QUESTIONABLE",
+    "slot": "Bench",
+    "injury": "OUT",
     "acq_type": "DRAFT",
     "acq_date": 1787886221994
    },
@@ -322,7 +322,7 @@
     "name": "Denzel Boston",
     "pos": "WR",
     "nfl": "CLE",
-    "slot": "Bench",
+    "slot": "FLEX",
     "injury": "ACTIVE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221994
@@ -1695,7 +1695,7 @@
     "pos": "RB",
     "nfl": "DET",
     "slot": "Bench",
-    "injury": "INJURY_RESERVE",
+    "injury": "QUESTIONABLE",
     "acq_type": "ADD",
     "acq_date": 1796893886566
    }
@@ -1706,7 +1706,7 @@
     "name": "Breece Hall",
     "pos": "RB",
     "nfl": "NYJ",
-    "slot": "FLEX",
+    "slot": "RB",
     "injury": "ACTIVE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221993
@@ -1736,7 +1736,7 @@
     "name": "Bhayshul Tuten",
     "pos": "RB",
     "nfl": "JAX",
-    "slot": "RB",
+    "slot": "Bench",
     "injury": "QUESTIONABLE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221993
@@ -1796,7 +1796,7 @@
     "name": "Travis Kelce",
     "pos": "TE",
     "nfl": "KC",
-    "slot": "Bench",
+    "slot": "FLEX",
     "injury": "ACTIVE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221994
@@ -2543,7 +2543,7 @@
     "pos": "WR",
     "nfl": "JAX",
     "slot": "Bench",
-    "injury": "QUESTIONABLE",
+    "injury": "ACTIVE",
     "acq_type": "TRADE",
     "acq_date": 1796297147042
    }
