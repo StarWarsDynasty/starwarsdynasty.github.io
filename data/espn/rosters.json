@@ -1,7 +1,7 @@
 {
  "source": "espn",
  "season": 2026,
- "updated": "2026-12-16T04:17:39+00:00",
+ "updated": "2026-12-16T19:25:45+00:00",
  "draft_complete": true,
  "teams": {
   "renbarger": [
@@ -676,8 +676,8 @@
     "name": "Bucky Irving",
     "pos": "RB",
     "nfl": "TB",
-    "slot": "RB",
-    "injury": "ACTIVE",
+    "slot": "Bench",
+    "injury": "QUESTIONABLE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221993
    },
@@ -756,7 +756,7 @@
     "name": "Chase Brown",
     "pos": "RB",
     "nfl": "CIN",
-    "slot": "Bench",
+    "slot": "RB",
     "injury": "ACTIVE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221993
@@ -1857,7 +1857,7 @@
     "pos": "TE",
     "nfl": "MIN",
     "slot": "TE",
-    "injury": "ACTIVE",
+    "injury": "QUESTIONABLE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221994
    },
@@ -2513,7 +2513,7 @@
     "pos": "RB",
     "nfl": "MIA",
     "slot": "Bench",
-    "injury": "DOUBTFUL",
+    "injury": "QUESTIONABLE",
     "acq_type": "TRADE",
     "acq_date": 1795141279988
    },
