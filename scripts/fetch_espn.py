@@ -9,6 +9,8 @@ draft results for the season in data/config.json, then updates:
                            dropped players, adds newly drafted rookies
   data/franchises.csv      fills espn_team_id, copies current team names
   data/events.csv          log of every automatic change
+  data/seasons.csv         adds the season's final standings once ESPN ranks
+                           every team; never changes a season already there
 
 Release detection compares against the previous ESPN snapshot, so nothing is
 released on the first run or right after the season number changes.
@@ -112,7 +114,7 @@ def main(dry_run=False):
     now = datetime.now(timezone.utc)
     today = now.date().isoformat()
 
-    data = get(season, league, ["mTeam", "mRoster", "mSettings", "mDraftDetail"], cookies)
+    data = get(season, league, ["mTeam", "mRoster", "mSettings", "mDraftDetail", "mStandings"], cookies)
     if data is None:
         print(f"ESPN has no {season} season for this league yet (not renewed). Nothing to sync.")
         report_path = ESPN_DIR / "report.json"
@@ -175,7 +177,9 @@ def main(dry_run=False):
         rec = t.get("record", {}).get("overall", {})
         records[fid] = {"team_name": team_name(t), "wins": rec.get("wins", 0),
                         "losses": rec.get("losses", 0), "ties": rec.get("ties", 0),
-                        "points_for": rec.get("pointsFor", 0)}
+                        "points_for": rec.get("pointsFor", 0),
+                        # ESPN's final standing: 0 until the season is over.
+                        "final_rank": t.get("rankCalculatedFinal") or t.get("rankFinal") or 0}
         rows = []
         for e in t.get("roster", {}).get("entries", []):
             p = e.get("playerPoolEntry", {}).get("player", {})
@@ -305,9 +309,41 @@ def main(dry_run=False):
             report["warnings"].append(
                 f"{c['player']} ({c['franchise']}) has an active contract but is not on an ESPN roster.")
 
+    # ---- Final standings -> seasons.csv, once ESPN has ranked all teams ----
+    status = data.get("status") or {}
+    ranks = sorted(r["final_rank"] for r in records.values())
+    ranked = len(records) == len(franchises) and ranks == list(range(1, len(franchises) + 1))
+    latest, final = status.get("latestScoringPeriod"), status.get("finalScoringPeriod")
+    played_out = latest is None or final is None or latest >= final
+    seasons_path = DATA / "seasons.csv"
+    seasons = read_csv(seasons_path)
+    already = any(str(r["season"]) == str(season) for r in seasons)
+    report["final_standings"] = {
+        "espn_final_ranks": {fid: r["final_rank"] for fid, r in records.items()},
+        "latest_scoring_period": latest, "final_scoring_period": final,
+        "all_teams_ranked": ranked,
+        "written_to_seasons_csv": already,
+    }
+    new_season_rows = []
+    if ranked and played_out and not already:
+        for fid, r in sorted(records.items(), key=lambda kv: kv[1]["final_rank"]):
+            new_season_rows.append({
+                "season": season, "franchise": fid, "team_name": r["team_name"],
+                "owners": fr_by_id[fid]["owners"], "place": r["final_rank"], "mark": "",
+                "wins": r["wins"], "losses": r["losses"], "ties": r["ties"]})
+        log("standings", f"{season} final standings", new_season_rows[0]["franchise"],
+            detail=f"champion {new_season_rows[0]['team_name']}; "
+                   f"last {new_season_rows[-1]['team_name']}")
+        report["final_standings"]["written_to_seasons_csv"] = True
+
     if dry_run:
         print(json.dumps(report, indent=1))
         return
+
+    if new_season_rows:
+        write_csv(seasons_path, seasons + new_season_rows,
+                  ["season", "franchise", "team_name", "owners", "place", "mark",
+                   "wins", "losses", "ties"])
 
     snapshot = {"source": "espn", "season": season,
                 "updated": now.isoformat(timespec="seconds"),

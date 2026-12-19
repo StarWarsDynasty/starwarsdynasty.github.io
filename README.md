@@ -12,7 +12,7 @@ All in `data/`. Edit them in the GitHub web editor (open the file, click the pen
 |---|---|---|
 | `contracts.csv` | One row per drafted player | Extensions, fixes |
 | `cap_trades.csv` | Cap money traded between teams | When a cap trade is reported |
-| `seasons.csv` | Final place and record for each franchise each season | After the season ends |
+| `seasons.csv` | Final place and record for each franchise each season | Filled in by the sync after the championship; edit only to fix |
 | `franchises.csv` | Owners (team names come from ESPN nightly) | Owner changes |
 | `config.json` | Current season, cap, extension step | Once a year |
 | `crawl.txt` | Yellow opening text on the landing page. First line is the title, blank lines separate paragraphs. | Once a year, for fun |
@@ -57,6 +57,7 @@ Add 12 rows after each season. `place` is a number. `mark` is `*` or `**` for th
 - Drop: marks the contract `released`. Extended players owe dead money from the season of the cut through the contract's last year.
 - After the auction: adds a contract row for every non-keeper pick, at the winning bid.
 - Writes problems to `data/espn/report.json` and every change to `data/events.csv`.
+- After the championship: once ESPN gives every team a final rank, adds that season's 12 rows to `seasons.csv` (place from ESPN, regular-season record, current team names and owners). It writes a season only once. `report.json` shows ESPN's final ranks each night under `final_standings`.
 
 Releases are only detected by comparing to the previous ESPN snapshot, so the first run never releases anyone.
 
@@ -81,7 +82,7 @@ If the sync fails with a 401 or 403, the cookies expired. Copy fresh ones from F
 
 In order:
 
-1. **After the season (spring):** add the final standings to `seasons.csv`, update owners in `franchises.csv` if anyone changed, and set `current_season` in `config.json` to the new season. The site switches to the upcoming draft: expiring contracts show as ended, Year B players show as "Extend or release," and budgets are for the new draft. Until ESPN renews the league, the nightly sync skips and `report.json` says so.
+1. **After the season (spring):** check the final standings in `seasons.csv` (the sync adds them automatically once ESPN finalizes the season; fix any row by hand and the sync leaves it alone), update owners in `franchises.csv` if anyone changed, and set `current_season` in `config.json` to the new season. The site switches to the upcoming draft: expiring contracts show as ended, Year B players show as "Extend or release," and budgets are for the new draft. Until ESPN renews the league, the nightly sync skips and `report.json` says so.
 2. **ESPN renews the league:** nothing to do. The next nightly sync picks it up and records every roster. Before anyone drops players, check that one sync has run since the renewal (`report.json` no longer says "has not renewed"), or run it by hand from the Actions tab.
 3. **Keepers submitted, non-keepers dropped in ESPN:** the next sync releases them. Rookie deals and expired contracts cost nothing. A contract with years left owes dead money starting this season.
 4. **Enter extensions:** set `years` in `contracts.csv` for each Year B player who was kept. Until then they show as "Extend or release" and don't count against the budget.
