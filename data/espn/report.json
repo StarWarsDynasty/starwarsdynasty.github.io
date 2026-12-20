@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-19T14:57:56+00:00",
+ "updated": "2026-12-20T15:13:37+00:00",
  "season": 2026,
  "warnings": [],
  "unmatched_contracts": [],
- "unmatched_teams": []
+ "unmatched_teams": [],
+ "final_standings": {
+  "espn_final_ranks": {
+   "renbarger": 0,
+   "andersen": 0,
+   "b_mcmillan": 0,
+   "k_mcmillan": 0,
+   "tusa_chen": 0,
+   "turowsky": 0,
+   "armijo_pendleton": 0,
+   "talaric_patch": 0,
+   "turner": 0,
+   "bubernak": 0,
+   "stone": 0,
+   "sands": 0
+  },
+  "latest_scoring_period": 15,
+  "final_scoring_period": 17,
+  "all_teams_ranked": false,
+  "written_to_seasons_csv": false
+ }
 }
