@@ -179,9 +179,18 @@ function currentRoster(fid) {
 
 // W-L-T counts every season. Titles, top 3, Jar Jars, and best finish skip
 // seasons marked "*" (2015-16, before contracts were in effect).
+// The current season's ESPN record, until its final standings are in seasons.csv.
+const inProgress = (fid) => {
+  if (D.seasons.some((s) => s.season === CUR())) return null;
+  return liveRecords()[fid] || null;
+};
+
 function franchiseSummary(fid) {
   const ss = D.seasons.filter((s) => s.franchise === fid);
-  const w = sum(ss.map((s) => s.wins)), l = sum(ss.map((s) => s.losses)), t = sum(ss.map((s) => s.ties));
+  const live = inProgress(fid);
+  const w = sum(ss.map((s) => s.wins)) + (live?.wins || 0);
+  const l = sum(ss.map((s) => s.losses)) + (live?.losses || 0);
+  const t = sum(ss.map((s) => s.ties)) + (live?.ties || 0);
   const counted = ss.filter((s) => s.mark !== "*");
   return {
     seasons: ss.length, w, l, t,
@@ -308,7 +317,7 @@ function pageHistory() {
     </section>
     <section aria-labelledby="h-rec">
       <h2 id="h-rec">Franchise records</h2>
-      <p class="note">Records belong to the franchise, not the owner. Completed seasons only. Select a column to sort.</p>
+      <p class="note">Records belong to the franchise, not the owner. ${D.franchises.some((f) => inProgress(f.id)) ? `W, L, T and Win % include the ${CUR()} season so far. Titles, Top 3, Jar Jars and Best count completed seasons.` : "Completed seasons only."} Select a column to sort.</p>
       <div class="table-wrap"><table id="rec">
         <thead><tr><th class="sortable">Franchise</th><th class="sortable">Owners</th>
         <th class="num sortable">W</th><th class="num sortable">L</th><th class="num sortable">T</th>
