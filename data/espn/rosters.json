@@ -1,7 +1,7 @@
 {
  "source": "espn",
  "season": 2026,
- "updated": "2026-12-20T15:13:37+00:00",
+ "updated": "2026-12-21T18:53:57+00:00",
  "draft_complete": true,
  "teams": {
   "renbarger": [
@@ -131,7 +131,7 @@
     "pos": "QB",
     "nfl": "MIA",
     "slot": "Bench",
-    "injury": "QUESTIONABLE",
+    "injury": "ACTIVE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221994
    },
@@ -283,7 +283,7 @@
     "pos": "WR",
     "nfl": "TEN",
     "slot": "WR",
-    "injury": "ACTIVE",
+    "injury": "QUESTIONABLE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221994
    },
@@ -323,7 +323,7 @@
     "pos": "WR",
     "nfl": "CLE",
     "slot": "Bench",
-    "injury": "QUESTIONABLE",
+    "injury": "ACTIVE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221994
    },
@@ -757,7 +757,7 @@
     "pos": "RB",
     "nfl": "CIN",
     "slot": "RB",
-    "injury": "ACTIVE",
+    "injury": "QUESTIONABLE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221993
    },
@@ -929,7 +929,7 @@
     "pos": "WR",
     "nfl": "WSH",
     "slot": "Bench",
-    "injury": "QUESTIONABLE",
+    "injury": "ACTIVE",
     "acq_type": "TRADE",
     "acq_date": 1792087623769
    },
@@ -979,7 +979,7 @@
     "pos": "K",
     "nfl": "PIT",
     "slot": "K",
-    "injury": "QUESTIONABLE",
+    "injury": "OUT",
     "acq_type": "ADD",
     "acq_date": 1794471744014
    },
@@ -1019,7 +1019,7 @@
     "pos": "QB",
     "nfl": "ARI",
     "slot": "Bench",
-    "injury": "ACTIVE",
+    "injury": "QUESTIONABLE",
     "acq_type": "ADD",
     "acq_date": 1796286800537
    },
@@ -1059,7 +1059,7 @@
     "pos": "RB",
     "nfl": "MIA",
     "slot": "RB",
-    "injury": "ACTIVE",
+    "injury": "QUESTIONABLE",
     "acq_type": "ADD",
     "acq_date": 1796963107962
    }
@@ -1171,7 +1171,7 @@
     "pos": "RB",
     "nfl": "GB",
     "slot": "FLEX",
-    "injury": "ACTIVE",
+    "injury": "QUESTIONABLE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221993
    },
@@ -1251,7 +1251,7 @@
     "pos": "QB",
     "nfl": "PIT",
     "slot": "SFLEX",
-    "injury": "ACTIVE",
+    "injury": "QUESTIONABLE",
     "acq_type": "ADD",
     "acq_date": 1795682431540
    },
@@ -1292,7 +1292,7 @@
     "name": "Bo Nix",
     "pos": "QB",
     "nfl": "DEN",
-    "slot": "SFLEX",
+    "slot": "Bench",
     "injury": "ACTIVE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221993
@@ -1312,7 +1312,7 @@
     "name": "Shedeur Sanders",
     "pos": "QB",
     "nfl": "CLE",
-    "slot": "Bench",
+    "slot": "SFLEX",
     "injury": "ACTIVE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221993
@@ -1545,7 +1545,7 @@
     "pos": "WR",
     "nfl": "DET",
     "slot": "WR",
-    "injury": "ACTIVE",
+    "injury": "QUESTIONABLE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221994
    },
@@ -1717,7 +1717,7 @@
     "pos": "WR",
     "nfl": "ATL",
     "slot": "WR",
-    "injury": "ACTIVE",
+    "injury": "QUESTIONABLE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221993
    },
@@ -1857,7 +1857,7 @@
     "pos": "TE",
     "nfl": "MIN",
     "slot": "TE",
-    "injury": "QUESTIONABLE",
+    "injury": "ACTIVE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221994
    },
@@ -2079,7 +2079,7 @@
     "pos": "QB",
     "nfl": "PHI",
     "slot": "SFLEX",
-    "injury": "QUESTIONABLE",
+    "injury": "DOUBTFUL",
     "acq_type": "ADD",
     "acq_date": 1793866799294
    },
@@ -2089,7 +2089,7 @@
     "pos": "RB",
     "nfl": "CIN",
     "slot": "Bench",
-    "injury": "QUESTIONABLE",
+    "injury": "ACTIVE",
     "acq_type": "ADD",
     "acq_date": 1795078975380
    },
@@ -2301,7 +2301,7 @@
     "pos": "RB",
     "nfl": "ATL",
     "slot": "RB",
-    "injury": "ACTIVE",
+    "injury": "QUESTIONABLE",
     "acq_type": "TRADE",
     "acq_date": 1795312515180
    },
@@ -2473,7 +2473,7 @@
     "pos": "QB",
     "nfl": "ARI",
     "slot": "Bench",
-    "injury": "QUESTIONABLE",
+    "injury": "ACTIVE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221994
    },
@@ -2513,7 +2513,7 @@
     "pos": "RB",
     "nfl": "MIA",
     "slot": "RB",
-    "injury": "QUESTIONABLE",
+    "injury": "OUT",
     "acq_type": "TRADE",
     "acq_date": 1795141279988
    },
