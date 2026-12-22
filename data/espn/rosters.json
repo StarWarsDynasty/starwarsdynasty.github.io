@@ -1,7 +1,7 @@
 {
  "source": "espn",
  "season": 2026,
- "updated": "2026-12-21T18:53:57+00:00",
+ "updated": "2026-12-22T16:42:07+00:00",
  "draft_complete": true,
  "teams": {
   "renbarger": [
@@ -435,7 +435,7 @@
     "pos": "TE",
     "nfl": "CHI",
     "slot": "Bench",
-    "injury": "OUT",
+    "injury": "QUESTIONABLE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221993
    },
@@ -514,7 +514,7 @@
     "name": "Rams D/ST",
     "pos": "D/ST",
     "nfl": "LAR",
-    "slot": "Bench",
+    "slot": "D/ST",
     "injury": "",
     "acq_type": "DRAFT",
     "acq_date": 1787886221994
@@ -574,8 +574,8 @@
     "name": "Tommy DeVito",
     "pos": "QB",
     "nfl": "NE",
-    "slot": "Bench",
-    "injury": "QUESTIONABLE",
+    "slot": "SFLEX",
+    "injury": "ACTIVE",
     "acq_type": "ADD",
     "acq_date": 1795275988189
    },
@@ -624,7 +624,7 @@
     "name": "Giants D/ST",
     "pos": "D/ST",
     "nfl": "NYG",
-    "slot": "D/ST",
+    "slot": "Bench",
     "injury": "",
     "acq_type": "ADD",
     "acq_date": 1797496682586
@@ -634,7 +634,7 @@
     "name": "Raheim Sanders",
     "pos": "RB",
     "nfl": "CLE",
-    "slot": "SFLEX",
+    "slot": "Bench",
     "injury": "ACTIVE",
     "acq_type": "ADD",
     "acq_date": 1797706650365
@@ -677,7 +677,7 @@
     "pos": "RB",
     "nfl": "TB",
     "slot": "Bench",
-    "injury": "OUT",
+    "injury": "QUESTIONABLE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221993
    },
@@ -979,7 +979,7 @@
     "pos": "K",
     "nfl": "PIT",
     "slot": "K",
-    "injury": "OUT",
+    "injury": "QUESTIONABLE",
     "acq_type": "ADD",
     "acq_date": 1794471744014
    },
@@ -1141,7 +1141,7 @@
     "pos": "QB",
     "nfl": "JAX",
     "slot": "Bench",
-    "injury": "OUT",
+    "injury": "QUESTIONABLE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221993
    },
@@ -1251,7 +1251,7 @@
     "pos": "QB",
     "nfl": "PIT",
     "slot": "SFLEX",
-    "injury": "QUESTIONABLE",
+    "injury": "OUT",
     "acq_type": "ADD",
     "acq_date": 1795682431540
    },
@@ -1483,7 +1483,7 @@
     "pos": "RB",
     "nfl": "DET",
     "slot": "Bench",
-    "injury": "OUT",
+    "injury": "ACTIVE",
     "acq_type": "ADD",
     "acq_date": 1796893886556
    }
@@ -1695,7 +1695,7 @@
     "pos": "RB",
     "nfl": "DET",
     "slot": "Bench",
-    "injury": "OUT",
+    "injury": "QUESTIONABLE",
     "acq_type": "ADD",
     "acq_date": 1796893886566
    }
@@ -1777,7 +1777,7 @@
     "pos": "WR",
     "nfl": "PHI",
     "slot": "WR",
-    "injury": "ACTIVE",
+    "injury": "QUESTIONABLE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221994
    },
@@ -1847,7 +1847,7 @@
     "pos": "WR",
     "nfl": "BAL",
     "slot": "Bench",
-    "injury": "ACTIVE",
+    "injury": "OUT",
     "acq_type": "DRAFT",
     "acq_date": 1787886221994
    },
@@ -1887,7 +1887,7 @@
     "pos": "WR",
     "nfl": "HOU",
     "slot": "Bench",
-    "injury": "ACTIVE",
+    "injury": "QUESTIONABLE",
     "acq_type": "ADD",
     "acq_date": 1794471744011
    },
@@ -2039,7 +2039,7 @@
     "pos": "TE",
     "nfl": "PHI",
     "slot": "Bench",
-    "injury": "OUT",
+    "injury": "QUESTIONABLE",
     "acq_type": "ADD",
     "acq_date": 1791484842264
    },
@@ -2119,7 +2119,7 @@
     "pos": "K",
     "nfl": "WSH",
     "slot": "K",
-    "injury": "ACTIVE",
+    "injury": "INJURY_RESERVE",
     "acq_type": "ADD",
     "acq_date": 1797496682585
    }
@@ -2321,7 +2321,7 @@
     "pos": "WR",
     "nfl": "WSH",
     "slot": "Bench",
-    "injury": "ACTIVE",
+    "injury": "DOUBTFUL",
     "acq_type": "ADD",
     "acq_date": 1796286800538
    },
@@ -2343,7 +2343,7 @@
     "pos": "RB",
     "nfl": "CLE",
     "slot": "Bench",
-    "injury": "OUT",
+    "injury": "QUESTIONABLE",
     "acq_type": "DRAFT",
     "acq_date": 1787886221994
    },
@@ -2513,7 +2513,7 @@
     "pos": "RB",
     "nfl": "MIA",
     "slot": "RB",
-    "injury": "OUT",
+    "injury": "QUESTIONABLE",
     "acq_type": "TRADE",
     "acq_date": 1795141279988
    },

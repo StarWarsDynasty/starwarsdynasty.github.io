@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T18:53:57+00:00",
+ "updated": "2026-12-22T16:42:07+00:00",
  "season": 2026,
  "warnings": [],
  "unmatched_contracts": [],
@@ -19,7 +19,7 @@
    "stone": 0,
    "sands": 0
   },
-  "latest_scoring_period": 15,
+  "latest_scoring_period": 16,
   "final_scoring_period": 17,
   "all_teams_ranked": false,
   "written_to_seasons_csv": false
